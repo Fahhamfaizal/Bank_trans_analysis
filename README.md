@@ -61,5 +61,5 @@ This analysis provides actionable insights to improve fraud monitoring and syste
 
 
 ## 📧 Contact
-Created by **Akshaya Jayakumar**  
-Feel free to connect on [LinkedIn](https://www.linkedin.com/in/akshaya-jayakumar/) for collaborations or feedback.
+Created by **Fahham Faizal**  
+Feel free to connect on [LinkedIn](www.linkedin.com/in/fahham-faizal) for collaborations or feedback.
